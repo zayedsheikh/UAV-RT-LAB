@@ -1,0 +1,3 @@
+system,samples,average_latency_us,max_jitter_us,min_latency_us,stddev_latency_us,deadline_misses
+linux,2000,927.3712469999999,2570.0,45.126,360.9555019448561,1
+nuttx,2000,519.2,1000.0,100.0,285.6258935662832,0

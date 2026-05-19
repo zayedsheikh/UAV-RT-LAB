@@ -1,0 +1,47 @@
+services:
+  lab:
+    build: .
+    image: uav-rt-lab:latest
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - nuttx-src:/opt/nuttxspace
+    stdin_open: true
+    tty: true
+
+  linux-benchmark:
+    image: uav-rt-lab:latest
+    build: .
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: bash -lc "make linux-run"
+
+  nuttx-build:
+    image: uav-rt-lab:latest
+    build: .
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - nuttx-src:/opt/nuttxspace
+    command: bash -lc "make nuttx-build"
+
+  nuttx-run:
+    image: uav-rt-lab:latest
+    build: .
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+      - nuttx-src:/opt/nuttxspace
+    command: bash -lc "make nuttx-run"
+
+  analyze:
+    image: uav-rt-lab:latest
+    build: .
+    working_dir: /workspace
+    volumes:
+      - .:/workspace
+    command: bash -lc "make analyze"
+
+volumes:
+  nuttx-src:

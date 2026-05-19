@@ -1,0 +1,5 @@
+config CUSTOM_APPS_JITTER_BENCH
+	tristate "UAV scheduling jitter benchmark"
+	default y
+	---help---
+		Build the 400 Hz UAV scheduling jitter benchmark as an NSH command.

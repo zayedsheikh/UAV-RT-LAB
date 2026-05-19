@@ -1,5 +1,4 @@
-# UAV-RT-LAB
-Benchmarking Determinism and Scheduling Latency in UAV Operating Systems: A Comparative Study of NuttX and RT-Preempt Linux in Virtualized Environments
+# UAV-RT-Lab
 
 UAV-RT-Lab is a small benchmarking lab for comparing scheduling latency between standard Linux and NuttX in a virtual test setup.
 
